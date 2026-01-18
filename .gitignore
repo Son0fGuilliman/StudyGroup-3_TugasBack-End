@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+*.js
+*.d.ts
+*.map
+
+# OS generated files
+.DS_Store
+Thumbs.db
